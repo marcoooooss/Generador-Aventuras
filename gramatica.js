@@ -1,33 +1,41 @@
 const gramatica = {
-  inicio: ["ERROR 404: #sujeto# #adjetivo# #accion# #espacio# #detalle#."],
+  // Reto 1 (#sujeto# #adjetivo#) + Reto 2 (#espacio# #detalle#) + Reto 3 (Temática de errores)
+  inicio: ["ERROR DEL SISTEMA: #sujeto# #adjetivo# #accion# #espacio# #detalle#."],
+  
   sujeto: [
     "El hámster del servidor",
     "La memoria RAM",
     "El compilador",
     "Un puntero nulo"
   ],
+  
+  // Reto 1: Regla de adjetivos (neutros para encajar con cualquier género)
   adjetivo: [
     "rebelde",
     "sobrecalentado",
     "existencial",
     "sin cafeína"
   ],
+  
   accion: [
     "ha decidido ignorar",
     "ha borrado por accidente",
     "está negociando con",
     "ha entrado en bucle infinito dentro de"
   ],
+  
+  // Reto 2: Lugar dividido en dos subestructuras (espacio + detalle)
   espacio: [
     "la base de datos",
     "el archivo principal",
     "la nube",
     "la tarjeta gráfica"
   ],
+  
   detalle: [
     "de producción",
     "un viernes a última hora",
-    "sin guardar copia de seguridad",
+    "sin copia de seguridad",
     "del sistema operativo"
   ]
 };
